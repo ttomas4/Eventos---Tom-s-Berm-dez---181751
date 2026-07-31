@@ -24,7 +24,7 @@ Instrucciones para clonar el repositorio y abrir la página
 
 Ingresar a la carpeta del proyecto:
 
-"cd Eventos---Tom-s-Berm-dez---181751.git"
+"cd Eventos---Tom-s-Berm-dez---181751"
 
 Instalar las dependencias:
 
