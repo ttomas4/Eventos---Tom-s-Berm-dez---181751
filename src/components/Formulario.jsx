@@ -62,7 +62,7 @@ function Formulario() {
           onMouseEnter={() => setHover(true)}
           onMouseLeave={() => setHover(false)}
           style={{
-            backgroundColor: hover ? "#2f80ed" : "#46e5c3",
+            backgroundColor: hover ? "#28486d" : "#504b68",
           }}
         >
           Enviar

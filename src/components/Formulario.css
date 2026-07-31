@@ -1,6 +1,6 @@
 body{
     margin:0;
-    background:#fcf9f9;
+    background:#282877;
     font-family:Verdana;
 }
 
@@ -13,7 +13,7 @@ body{
 
 .formulario{
     width:360px;
-    background:#325586;
+    background:#061730;
     padding:35px;
     border-radius:15px;
 }
